@@ -54,6 +54,12 @@ sdk.dir=C\:\\Users\\jylee\\AppData\\Local\\Android\\Sdk
   * Select Module on the left panel
   * tab `Debugger` -> tab `Symbol Directories`
   * Set `/home/wom/jylee/gst-docs_1_19_2/examples/tutorials/android/android-tutorial-1/build/intermediates/ndkBuild/debug/obj`  
+
+## 1.16.3
+
+| Build | Run | Native Debug | Android Studio | AGP | Gradle | NDK | Descriptions |
+|---    |-----| ---   | ---            | --- | ---    | --- | ---          |
+|   O   |  O  |   O   | 4.2.2 | 3.1.4    | 4.8.1 | 21.4.7075529 |              |
 ## env Setup
 * Environment Variables
 ```
