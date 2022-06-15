@@ -47,8 +47,13 @@ sdk.dir=C\:\\Users\\jylee\\AppData\\Local\\Android\\Sdk
 
 | Build | Run | Native Debug | Android Studio | AGP | Gradle | NDK | Descriptions |
 |---    |-----| ---   | ---            | --- | ---    | --- | ---          |
-|   ?   |  ?  |   ?   | 4.2.2 | 3.1.4    | 4.8.1 | 21.4.7075529 |              |
+|   O   |  O  |   O   | 4.2.2 | 3.1.4    | 4.8.1 | 21.4.7075529 |              |
 
+* Setup for C++ Native Code (https://stackoverflow.com/questions/71369591/android-studio-ndk-hello-from-c-project-cant-debug-cant-set-breakpoint)
+  * `Run -> Edit Configurations`
+  * Select Module on the left panel
+  * tab `Debugger` -> tab `Symbol Directories`
+  * Set `/home/wom/jylee/gst-docs_1_19_2/examples/tutorials/android/android-tutorial-1/build/intermediates/ndkBuild/debug/obj`  
 ## env Setup
 * Environment Variables
 ```
