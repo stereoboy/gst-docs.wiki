@@ -39,7 +39,7 @@ sdk.dir=C\:\\Users\\jylee\\AppData\\Local\\Android\\Sdk
 
 | Build | Run | Native Debug | Android Studio | AGP | Gradle | NDK | Descriptions |
 |---    |-----| ---   | ---            | --- | ---    | --- | ---          |
-|  O    |  O  |   O   | 3.1.4 | 3.2    | 4.4 | 19.2.5345600 |              |
+|  O    |  O  |   O   | 3.2 | 3.1.4    | 4.4 | 19.2.5345600 |              |
 
 * Successful Debugging (Native/Java/Auto) depends on Android Studio Version
   * https://stackoverflow.com/questions/46951327/the-following-packages-are-not-available-package-id-lldb3-0-android-studio
