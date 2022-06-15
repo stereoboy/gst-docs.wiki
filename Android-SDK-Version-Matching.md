@@ -44,6 +44,11 @@ sdk.dir=C\:\\Users\\jylee\\AppData\\Local\\Android\\Sdk
 * Successful Debugging (Native/Java/Auto) depends on Android Studio Version
   * https://stackoverflow.com/questions/46951327/the-following-packages-are-not-available-package-id-lldb3-0-android-studio
     * It looks like Some version has related issues
+
+| Build | Run | Native Debug | Android Studio | AGP | Gradle | NDK | Descriptions |
+|---    |-----| ---   | ---            | --- | ---    | --- | ---          |
+|   ?   |  ?  |   ?   | 4.2.2 | 3.1.4    | 4.8.1 | 21.4.7075529 |              |
+
 ## env Setup
 * Environment Variables
 ```
