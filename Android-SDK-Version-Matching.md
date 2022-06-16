@@ -41,15 +41,16 @@ sdk.dir=C\:\\Users\\jylee\\AppData\\Local\\Android\\Sdk
 |---    |-----| ---   | ---            | --- | ---    | --- | ---          |
 |  O    |  O  |   O   | 3.2 | 3.1.4    | 4.4 | 19.2.5345600 |              |
 
-* Successful Debugging (Native/Java/Auto) depends on Android Studio Version
+* **!!!CONCLUSION!!!**
+  * Successful Debugging (Native/Java/Auto) depends on Android Studio Version
   * https://stackoverflow.com/questions/46951327/the-following-packages-are-not-available-package-id-lldb3-0-android-studio
     * It looks like Some version has related issues
 
 | Build | Run | Native Debug | Android Studio | AGP | Gradle | NDK | Descriptions |
 |---    |-----| ---   | ---            | --- | ---    | --- | ---          |
-|   O   |  O  |   O   | 4.2.2 | 3.1.4    | 4.8.1 | 21.4.7075529 |              |
+|   O   |  O  |   O   | 4.2.2 | 3.1.4    | 4.8.1 | 21.4.7075529 |       ^[1]       |
 
-* Setup for C++ Native Code (https://stackoverflow.com/questions/71369591/android-studio-ndk-hello-from-c-project-cant-debug-cant-set-breakpoint)
+* [1] Setup for C++ Native Code (https://stackoverflow.com/questions/71369591/android-studio-ndk-hello-from-c-project-cant-debug-cant-set-breakpoint)
   * `Run -> Edit Configurations`
   * Select Module on the left panel
   * tab `Debugger` -> tab `Symbol Directories`
