@@ -48,14 +48,14 @@ sdk.dir=C\:\\Users\\jylee\\AppData\\Local\\Android\\Sdk
 
 | Build | Run | Native Debug | Android Studio | AGP | Gradle | NDK | Descriptions |
 |---    |-----| ---   | ---            | --- | ---    | --- | ---          |
-|   O   |  O  |   O   | 4.2.2 | 3.1.4    | 4.8.1 | 21.4.7075529 |       ^[1]       |
+|   O   |  O  |   O   | 4.2.2 | 3.1.4    | 4.8.1 | 21.4.7075529 |       ^[1]  ^[2]     |
 
 * [1] Setup for C++ Native Code (https://stackoverflow.com/questions/71369591/android-studio-ndk-hello-from-c-project-cant-debug-cant-set-breakpoint)
   * `Run -> Edit Configurations`
   * Select Module on the left panel
   * tab `Debugger` -> tab `Symbol Directories`
   * Set `/home/wom/jylee/gst-docs_1_19_2/examples/tutorials/android/android-tutorial-1/build/intermediates/ndkBuild/debug/obj`  
-
+* ^[2] After stopping debugging, app does not stop automatically. User stop app by manually clicking the close button in VR. 
 ## 1.16.3
 
 | Build | Run | Native Debug | Android Studio | AGP | Gradle | NDK | Descriptions |
