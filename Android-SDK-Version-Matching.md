@@ -56,6 +56,7 @@ sdk.dir=C\:\\Users\\jylee\\AppData\\Local\\Android\\Sdk
   * tab `Debugger` -> tab `Symbol Directories`
   * Set `/home/wom/jylee/gst-docs_1_19_2/examples/tutorials/android/android-tutorial-1/build/intermediates/ndkBuild/debug/obj`  
 * ^[2] After stopping debugging, app does not stop automatically. User stop app by manually clicking the close button in VR. 
+  * It seems like because of Native project (NDK + C++)
 ## 1.16.3
 
 | Build | Run | Native Debug | Android Studio | AGP | Gradle | NDK | Descriptions |
