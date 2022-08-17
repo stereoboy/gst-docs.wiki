@@ -8,7 +8,7 @@
 | gst-docs | 1.19.2 |
 |gstreamer-binary | 1.19.2 |
 ### Settings
-* `gradle.properties`
+* new file `gradle.properties`
 ```
 # references
 # - https://tomgregory.com/gradle-project-properties-best-practices/
